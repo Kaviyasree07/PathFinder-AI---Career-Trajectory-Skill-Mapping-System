@@ -1,0 +1,34 @@
+source,target,time_cost_weeks,difficulty_1_5
+Zero Knowledge,Intro to Programming,2,1
+Zero Knowledge,HTML,2,1
+Zero Knowledge,Networking Basics,3,2
+Intro to Programming,Python Basics,4,2
+Python Basics,OOP in Python,3,3
+Python Basics,Git & Version Control,1,1
+Python Basics,SQL Basics,3,2
+Python Basics,Pandas,3,2
+Python Basics,Statistics & Prob,4,3
+Python Basics,Node.js & REST APIs,5,3
+OOP in Python,Data Structures & Algo,6,4
+OOP in Python,Machine Learning,8,4
+SQL Basics,Data Analyst Role,1,1
+SQL Basics,Databases (SQL+NoSQL),3,2
+Pandas,Data Visualization,2,2
+Data Visualization,Data Analyst Role,1,1
+Statistics & Prob,Data Analyst Role,1,1
+Statistics & Prob,Linear Algebra,4,4
+Linear Algebra,Machine Learning,1,1
+Machine Learning,Deep Learning,8,5
+Deep Learning,Model Deployment,4,3
+Model Deployment,ML Engineer Role,1,1
+HTML,CSS,2,1
+CSS,JavaScript,6,3
+JavaScript,React,6,3
+React,Full Stack Dev Role,1,1
+Node.js & REST APIs,Full Stack Dev Role,1,1
+Databases (SQL+NoSQL),Full Stack Dev Role,1,1
+Networking Basics,Linux & CLI,3,2
+Linux & CLI,Ethical Hacking Basics,6,4
+Linux & CLI,Cryptography,5,4
+Ethical Hacking Basics,Cyber Security Analyst,1,1
+Cryptography,Cyber Security Analyst,1,1
